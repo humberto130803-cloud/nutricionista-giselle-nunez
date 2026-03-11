@@ -1,0 +1,35 @@
+{
+  "google": {
+    "name": "Nutricionista Panamá Lic. Giselle Núñez",
+    "category": "Nutricionista",
+    "address": "Panamá, Provincia de Panamá",
+    "phone": "340-9994",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 2:30 a 5 p.m., Copiar el horario de atención"
+    },
+    "rating": "5.0",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Erika Fernández\nLocal Guide · 9 opiniones · 422 fotos",
+        "stars": "5",
+        "text": "Muy buena atención."
+      },
+      {
+        "name": "Erika Fernández\nLocal Guide · 9 opiniones · 422 fotos",
+        "stars": "5",
+        "text": "Muy buena atención."
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T14:26:44.084710"
+}
